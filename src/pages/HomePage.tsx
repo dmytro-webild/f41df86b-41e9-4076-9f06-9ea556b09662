@@ -54,7 +54,7 @@ export default function HomePage() {
         <AboutPortraitHistory
           titleQuiet="Trusted Legal Leadership"
           title="Meet Jack Heckman"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg?_wi=1"
           imageAlt="Jack Heckman, Managing Attorney"
           name="Jack Heckman"
           role="Managing Attorney"
@@ -168,7 +168,7 @@ export default function HomePage() {
               role: "Managing Attorney & Founder",
               focus: "Real Estate & Estate Planning",
               bio: "Over two decades of experience providing trusted legal counsel for real estate closings, wills, trusts, and business formation in Greenville.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg?_wi=2",
               imageAlt: "Jack Heckman, Managing Attorney"
             },
             {
