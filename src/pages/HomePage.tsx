@@ -157,7 +157,7 @@ export default function HomePage() {
             },
             {
               name: "Anna Bryant",
-              role: "Senior Real Estate Paralegal",
+              role: "Senior Paralegal",
               focus: "Title & Closing Coordination",
               bio: "Manages title searches, document preparation, and lender coordination to ensure flawless real estate transactions across Upstate South Carolina.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585556-qax7jeiy.png",
