@@ -172,7 +172,7 @@ export default function HomePage() {
               imageAlt: "Jack Heckman, Managing Attorney"
             },
             {
-              name: "Sarah Mitchell",
+              name: "Anna Bryant",
               role: "Senior Real Estate Paralegal",
               focus: "Title & Closing Coordination",
               bio: "Manages title searches, document preparation, and lender coordination to ensure flawless real estate transactions across Upstate South Carolina.",
@@ -180,7 +180,7 @@ export default function HomePage() {
               imageAlt: "Sarah Mitchell, Senior Real Estate Paralegal"
             },
             {
-              name: "Emily Vance",
+              name: "Willow",
               role: "Legal Administrator",
               focus: "Estate Planning & Client Relations",
               bio: "Assists clients through initial legal consultations, estate document preparation, entity filings, and responsive client communication.",
