@@ -12,7 +12,8 @@ type Link = { text: string; href: string };
 type Contact = { label: string; text: string; href: string };
 
 type FooterCycleWordmarkProps = {
-  brand: string;
+  brand?: string;
+  showWordmark?: boolean;
   titleLead: string;
   cycleWords: string[];
   titleQuiet?: string;
@@ -27,7 +28,8 @@ type FooterCycleWordmarkProps = {
 };
 
 const FooterCycleWordmark = ({
-  brand,
+  brand = "",
+  showWordmark = false,
   titleLead,
   cycleWords,
   titleQuiet,
@@ -72,7 +74,7 @@ const FooterCycleWordmark = ({
   const columns = contacts.length + (socials.length > 0 ? 1 : 0);
 
   return (
-    <footer aria-label={ariaLabel ?? `${brand} footer`} className={cn("relative -mt-px overflow-hidden bg-deep pt-[var(--section-space)] text-deep-foreground", className)}>
+    <footer aria-label={ariaLabel ?? `${brand} footer`} className={cn("relative -mt-px overflow-hidden bg-deep py-[var(--section-space)] text-deep-foreground", className)}>
       <div className="mx-auto w-[var(--container)]">
         <motion.h2
           aria-label={[titleLead, words[0], titleQuiet].filter(Boolean).join(" ")}
@@ -169,24 +171,26 @@ const FooterCycleWordmark = ({
         )}
       </div>
 
-      <div ref={boxRef} aria-hidden="true" className="relative mx-auto mt-[clamp(2.5rem,5vw,4rem)] w-[var(--container)]">
-        <p ref={measureRef} className="pointer-events-none invisible absolute left-0 top-0 w-max whitespace-pre font-[family-name:var(--font-heading)] text-[length:var(--text-display)] font-medium leading-[1] tracking-[var(--heading-tracking)]">
-          {brand}
-        </p>
-        <div style={{ height: `calc(var(--text-display) * ${scale} * 0.62)` }} className="relative overflow-hidden">
-          <motion.p
-            initial={reduce ? false : { opacity: 0.001, y: "30%" }}
-            whileInView={{ opacity: 1, y: "0%" }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.8, ease: EASE }}
-            style={{ fontSize: `calc(var(--text-display) * ${scale})` }}
-            className="whitespace-pre text-center font-[family-name:var(--font-heading)] font-medium leading-[1] tracking-[var(--heading-tracking)] text-deep-foreground"
-          >
+      {showWordmark && brand && (
+        <div ref={boxRef} aria-hidden="true" className="relative mx-auto mt-[clamp(2.5rem,5vw,4rem)] w-[var(--container)]">
+          <p ref={measureRef} className="pointer-events-none invisible absolute left-0 top-0 w-max whitespace-pre font-[family-name:var(--font-heading)] text-[length:var(--text-display)] font-medium leading-[1] tracking-[var(--heading-tracking)]">
             {brand}
-          </motion.p>
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] backdrop-blur-[10px] [mask-image:linear-gradient(to_bottom,transparent,black)]" />
+          </p>
+          <div style={{ height: `calc(var(--text-display) * ${scale} * 0.62)` }} className="relative overflow-hidden">
+            <motion.p
+              initial={reduce ? false : { opacity: 0.001, y: "30%" }}
+              whileInView={{ opacity: 1, y: "0%" }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.8, ease: EASE }}
+              style={{ fontSize: `calc(var(--text-display) * ${scale})` }}
+              className="whitespace-pre text-center font-[family-name:var(--font-heading)] font-medium leading-[1] tracking-[var(--heading-tracking)] text-deep-foreground"
+            >
+              {brand}
+            </motion.p>
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] backdrop-blur-[10px] [mask-image:linear-gradient(to_bottom,transparent,black)]" />
+          </div>
         </div>
-      </div>
+      )}
     </footer>
   );
 };
