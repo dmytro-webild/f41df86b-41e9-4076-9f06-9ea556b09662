@@ -63,10 +63,6 @@ export default function Layout() {
           ]}
           socials={[
             {
-              text: "LinkedIn",
-              href: "#"
-            },
-            {
               text: "Greenville Office",
               href: "#contact"
             }
