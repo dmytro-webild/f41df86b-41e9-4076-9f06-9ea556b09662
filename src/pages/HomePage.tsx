@@ -29,7 +29,7 @@ export default function HomePage() {
             href: "#contact-booking-card",
             avatarSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797482535974-bijknimf.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg"
           imageAlt="Heckman Law Firm building in Greenville, SC"
         />
       </div>
