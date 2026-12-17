@@ -43,10 +43,6 @@ export default function HomePage() {
           role="Managing Attorney"
           socials={[
             {
-              text: "LinkedIn",
-              href: "#"
-            },
-            {
               text: "Contact Office",
               href: "#contact"
             }
