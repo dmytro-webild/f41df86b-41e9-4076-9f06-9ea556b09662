@@ -27,7 +27,7 @@ export default function HomePage() {
           primaryButton={{
             text: "Schedule Consultation",
             href: "#contact-booking-card",
-            avatarSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg"
+            avatarSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg"
           }}
           images={[
             {
@@ -329,7 +329,7 @@ export default function HomePage() {
             titleQuiet: "Schedule a legal",
             title: "Consultation with Jack",
             description: "Speak directly with attorney Jack Heckman about your real estate, estate planning, or business needs.",
-            imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg",
             imageAlt: "Front view of man working on laptop",
             cta: {
               text: "Contact Us Today",
