@@ -27,13 +27,17 @@ export default function Layout() {
               href: "#staff"
             },
             {
-              name: "FAQ",
+              name: "Pricing",
+              href: "#pricing"
+            },
+            {
+              name: "Contact",
               href: "#contact"
             }
           ]}
           cta={{
             text: "Contact Us",
-            href: "#contact-booking-card"
+            href: "#contact"
           }}
         />
       </header>
@@ -64,7 +68,7 @@ export default function Layout() {
             },
             {
               text: "Greenville Office",
-              href: "#contact-booking-card"
+              href: "#contact"
             }
           ]}
           links={[
@@ -85,12 +89,12 @@ export default function Layout() {
               href: "#staff"
             },
             {
-              text: "FAQ",
-              href: "#contact"
+              text: "Pricing",
+              href: "#pricing"
             },
             {
               text: "Contact",
-              href: "#contact-booking-card"
+              href: "#contact"
             }
           ]}
           copyright="© 2026 Heckman Law Firm. All rights reserved."

@@ -5,7 +5,6 @@ import TeamGridCard from "@/components/sections/team/TeamGridCard";
 import PricingTiltedCard from "@/components/sections/pricing/PricingTiltedCard";
 import TestimonialQuoteGrid from "@/components/sections/testimonial/TestimonialQuoteGrid";
 import FaqStickyBooking from "@/components/sections/faq/FaqStickyBooking";
-import ContactBookingCard from "@/components/sections/contact/ContactBookingCard";
 import LaunchfolioLoader from "@/components/kit/LaunchfolioLoader";
 
 export default function HomePage() {
@@ -26,7 +25,7 @@ export default function HomePage() {
           description=" The Heckman Law Firm offers dedicated legal guidance for property closings, estate planning, wills, trusts, and business formation."
           primaryButton={{
             text: "Schedule Consultation",
-            href: "#contact-booking-card",
+            href: "#contact",
             avatarSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg"
           }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg"
@@ -49,7 +48,7 @@ export default function HomePage() {
             },
             {
               text: "Contact Office",
-              href: "#contact-booking-card"
+              href: "#contact"
             }
           ]}
           paragraphs={[
@@ -105,37 +104,37 @@ export default function HomePage() {
               title: "Real Estate Closings",
               description: "Seamless handling of residential and commercial property transactions in Greenville, ensuring clear titles and smooth closings.",
               icon: "Home",
-              href: "#contact-booking-card"
+              href: "#contact"
             },
             {
               title: "Wills and Trusts",
               description: "Comprehensive planning to safeguard your family assets and ensure your exact wishes are followed for future generations.",
               icon: "ShieldCheck",
-              href: "#contact-booking-card"
+              href: "#contact"
             },
             {
               title: "Small Business Formation",
               description: "Legal guidance for establishing LLCs, corporations, and partnerships tailored to your business goals in South Carolina.",
               icon: "Briefcase",
-              href: "#contact-booking-card"
+              href: "#contact"
             },
             {
               title: "Title & Closing Services",
               description: "Thorough title examination and legal representation during property acquisitions and refinancing.",
               icon: "Landmark",
-              href: "#contact-booking-card"
+              href: "#contact"
             },
             {
               title: "Estate Administration",
               description: "Dedicated assistance for executors and families navigating probate and estate distribution efficiently.",
               icon: "FileText",
-              href: "#contact-booking-card"
+              href: "#contact"
             },
             {
               title: "Contract Drafting & Review",
               description: "Clear and protective legal agreements designed to safeguard your personal and commercial interests.",
               icon: "PenLine",
-              href: "#contact-booking-card"
+              href: "#contact"
             }
           ]}
         />
@@ -204,7 +203,7 @@ export default function HomePage() {
             ],
             cta: {
               text: "Schedule Consultation",
-              href: "#contact-booking-card"
+              href: "#contact"
             }
           }}
           altPlan={{
@@ -219,7 +218,7 @@ export default function HomePage() {
             ],
             cta: {
               text: "Inquire Today",
-              href: "#contact-booking-card"
+              href: "#contact"
             }
           }}
         />
@@ -317,28 +316,8 @@ export default function HomePage() {
             imageAlt: "Front view of man working on laptop",
             cta: {
               text: "Contact Us Today",
-              href: "#contact-booking-card"
+              href: "#contact"
             }
-          }}
-        />
-      </div>
-
-      <div id="contact-booking-card" data-webild-section="ContactBookingCard" data-webild-section-id="ContactBookingCard-1" data-section="contact-booking-card">
-        <ContactBookingCard
-          title="Contact Heckman Law Firm"
-          fields={{
-            name: "Full Name",
-            email: "Email Address",
-            message: "Describe your legal matter"
-          }}
-          submitText="Send Message"
-          successText="Thank you. Jack Heckman will contact you shortly."
-          sendingText="Sending inquiry..."
-          errorText="Unable to send. Please call (."
-          cardTitle="Call Jack Heckman Today"
-          cta={{
-            text: "",
-            href: ""
           }}
         />
       </div>
