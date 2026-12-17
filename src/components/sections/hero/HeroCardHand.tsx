@@ -39,7 +39,9 @@ type HeroCardHandProps = {
   description?: string;
   primaryButton?: Button & { avatarSrc?: string; youText?: string };
   secondaryButton?: Button;
-  images: HandImage[];
+  images?: HandImage[];
+  imageSrc?: string;
+  imageAlt?: string;
   introDelay?: number;
   ariaLabel?: string;
   className?: string;
@@ -53,7 +55,9 @@ const HeroCardHand = ({
   description,
   primaryButton,
   secondaryButton,
-  images,
+  images = [],
+  imageSrc,
+  imageAlt,
   introDelay = 0,
   ariaLabel,
   className,
@@ -139,26 +143,37 @@ const HeroCardHand = ({
         </div>
 
         <div data-card-hand-slot className="relative mx-auto aspect-[5/4] w-full max-w-[28rem] lg:max-w-none">
-          <motion.div
-            initial={reduce ? false : { opacity: 0.001, scale: 0.8, y: 200 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: EASE, delay: introDelay }}
-            aria-hidden={paired && !reduce ? true : undefined}
-            className={cn("absolute inset-0", paired && !reduce && "lg:invisible")}
-          >
-            {hand.map((image, index) => {
-              const [x, y, rotate] = poses[index];
-              return (
-                <div
-                  key={`${index}-${image.src}`}
-                  style={{ left: `${50 + x * 100 - 35}%`, top: `${50 + y * 100}%`, zIndex: hand.length - index, transform: `translateY(-50%) rotate(${rotate}deg)` }}
-                  className="absolute aspect-[4/3] w-[70%] overflow-hidden rounded-[var(--radius-image)] shadow-[0_0_0_6px_var(--card),0_24px_48px_-16px_color-mix(in_srgb,var(--foreground)_28%,transparent)]"
-                >
-                  <Media src={image.src} alt={image.alt ?? ""} loading="eager" decoding="async" className="size-full object-cover" />
-                </div>
-              );
-            })}
-          </motion.div>
+          {imageSrc ? (
+            <motion.div
+              initial={reduce ? false : { opacity: 0.001, scale: 0.9, y: 20 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              transition={{ duration: 0.6, ease: EASE, delay: introDelay + 0.2 }}
+              className="relative size-full overflow-hidden rounded-[var(--radius-image)] border border-border shadow-[0_0_0_6px_var(--card),0_24px_48px_-16px_color-mix(in_srgb,var(--foreground)_28%,transparent)]"
+            >
+              <Media src={imageSrc} alt={imageAlt ?? ""} loading="eager" decoding="async" className="size-full object-cover" />
+            </motion.div>
+          ) : hand.length > 0 ? (
+            <motion.div
+              initial={reduce ? false : { opacity: 0.001, scale: 0.8, y: 200 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              transition={{ duration: 0.5, ease: EASE, delay: introDelay }}
+              aria-hidden={paired && !reduce ? true : undefined}
+              className={cn("absolute inset-0", paired && !reduce && "lg:invisible")}
+            >
+              {hand.map((image, index) => {
+                const [x, y, rotate] = poses[index];
+                return (
+                  <div
+                    key={`${index}-${image.src}`}
+                    style={{ left: `${50 + x * 100 - 35}%`, top: `${50 + y * 100}%`, zIndex: hand.length - index, transform: `translateY(-50%) rotate(${rotate}deg)` }}
+                    className="absolute aspect-[4/3] w-[70%] overflow-hidden rounded-[var(--radius-image)] shadow-[0_0_0_6px_var(--card),0_24px_48px_-16px_color-mix(in_srgb,var(--foreground)_28%,transparent)]"
+                  >
+                    <Media src={image.src} alt={image.alt ?? ""} loading="eager" decoding="async" className="size-full object-cover" />
+                  </div>
+                );
+              })}
+            </motion.div>
+          ) : null}
         </div>
       </div>
     </section>

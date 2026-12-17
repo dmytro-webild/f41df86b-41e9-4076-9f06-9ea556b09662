@@ -29,24 +29,8 @@ export default function HomePage() {
             href: "#contact-booking-card",
             avatarSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg"
           }}
-          images={[
-            {
-              src: "https://img.b2bpic.net/free-photo/trans-person-working-office-with-colleagues_23-2149286973.jpg",
-              alt: "professional team meeting in office"
-            },
-            {
-              src: "https://img.b2bpic.net/free-photo/paper-blank-with-stamp-approved-key_23-2147764242.jpg",
-              alt: "Approved real estate deed and key"
-            },
-            {
-              src: "https://img.b2bpic.net/free-photo/successful-office-employers-comparing-analytics-data-together-focused-confident-female-managers-pointing-documents-reports-meeting-room-teamwork-business-management-concept_74855-7827.jpg",
-              alt: "three professionals reviewing documents together"
-            },
-            {
-              src: "https://img.b2bpic.net/free-photo/paper-blank-with-stamp-approved-key_23-2147764242.jpg",
-              alt: "Law firm office desk setup"
-            }
-          ]}
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797482535974-bijknimf.jpg"
+          imageAlt="Heckman Law Firm building in Greenville, SC"
         />
       </div>
 
