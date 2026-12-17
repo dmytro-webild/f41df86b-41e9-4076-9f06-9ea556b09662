@@ -40,7 +40,7 @@ export default function HomePage() {
           imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg?_wi=1"
           imageAlt="Jack Heckman, Managing Attorney"
           name="Jack Heckman"
-          role="Managing Attorney"
+          role="Founder| Managing Attorney"
           socials={[
             {
               text: "Contact Office",
