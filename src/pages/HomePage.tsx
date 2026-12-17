@@ -22,7 +22,7 @@ export default function HomePage() {
           titleQuiet="Integrity and"
           title="trusted legal counsel."
           descriptionLead="Greenville real estate & estate planning."
-          description="Jack Heckman offers dedicated legal guidance for property closings, estate planning, wills, trusts, and business formation."
+          description=" The Heckman Law Firm offers dedicated legal guidance for property closings, estate planning, wills, trusts, and business formation."
           primaryButton={{
             text: "Schedule Consultation",
             href: "#contact-booking-card",
