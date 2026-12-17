@@ -1,6 +1,7 @@
 import HeroCardHand from "@/components/sections/hero/HeroCardHand";
 import AboutPortraitHistory from "@/components/sections/about/AboutPortraitHistory";
 import FeaturesToolStackList from "@/components/sections/features/FeaturesToolStackList";
+import TeamGridCard from "@/components/sections/team/TeamGridCard";
 import PricingTiltedCard from "@/components/sections/pricing/PricingTiltedCard";
 import TestimonialQuoteGrid from "@/components/sections/testimonial/TestimonialQuoteGrid";
 import FaqStickyBooking from "@/components/sections/faq/FaqStickyBooking";
@@ -26,7 +27,7 @@ export default function HomePage() {
           primaryButton={{
             text: "Schedule Consultation",
             href: "#contact-booking-card",
-            avatarSrc: "https://img.b2bpic.net/free-photo/all-day-my-work_329181-11453.jpg"
+            avatarSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg"
           }}
           images={[
             {
@@ -53,8 +54,8 @@ export default function HomePage() {
         <AboutPortraitHistory
           titleQuiet="Trusted Legal Leadership"
           title="Meet Jack Heckman"
-          imageSrc="https://img.b2bpic.net/free-photo/successful-office-employers-comparing-analytics-data-together-focused-confident-female-managers-pointing-documents-reports-meeting-room-teamwork-business-management-concept_74855-7827.jpg"
-          imageAlt="three professionals reviewing documents together"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg"
+          imageAlt="Jack Heckman, Managing Attorney"
           name="Jack Heckman"
           role="Managing Attorney"
           socials={[
@@ -151,6 +152,40 @@ export default function HomePage() {
               description: "Clear and protective legal agreements designed to safeguard your personal and commercial interests.",
               icon: "PenLine",
               href: "#contact-booking-card"
+            }
+          ]}
+        />
+      </div>
+
+      <div id="staff" data-webild-section="TeamGridCard" data-webild-section-id="TeamGridCard-1" data-section="staff">
+        <TeamGridCard
+          titleQuiet="Legal Professionals"
+          title="Our Dedicated Team"
+          description="Dedicated professionals committed to delivering exceptional legal guidance for real estate, estate planning, and business formation in Greenville."
+          members={[
+            {
+              name: "Jack Heckman",
+              role: "Managing Attorney & Founder",
+              focus: "Real Estate & Estate Planning",
+              bio: "Over two decades of experience providing trusted legal counsel for real estate closings, wills, trusts, and business formation in Greenville.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg",
+              imageAlt: "Jack Heckman, Managing Attorney"
+            },
+            {
+              name: "Sarah Mitchell",
+              role: "Senior Real Estate Paralegal",
+              focus: "Title & Closing Coordination",
+              bio: "Manages title searches, document preparation, and lender coordination to ensure flawless real estate transactions across Upstate South Carolina.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585556-qax7jeiy.png",
+              imageAlt: "Sarah Mitchell, Senior Real Estate Paralegal"
+            },
+            {
+              name: "Emily Vance",
+              role: "Legal Administrator",
+              focus: "Estate Planning & Client Relations",
+              bio: "Assists clients through initial legal consultations, estate document preparation, entity filings, and responsive client communication.",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585559-y2xwy7ei.jpg",
+              imageAlt: "Emily Vance, Legal Administrator"
             }
           ]}
         />

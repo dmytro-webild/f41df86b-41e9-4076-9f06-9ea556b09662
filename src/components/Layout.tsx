@@ -8,7 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarPillCollapse
           brand="Heckman Law Firm"
-          avatarSrc="https://images.pexels.com/photos/8727530/pexels-photo-8727530.jpeg?auto=compress&w=400"
+          avatarSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585558-6x59ka25.jpg"
           navItems={[
             {
               name: "Home",
@@ -21,6 +21,10 @@ export default function Layout() {
             {
               name: "Practice Areas",
               href: "#services"
+            },
+            {
+              name: "Our Staff",
+              href: "#staff"
             },
             {
               name: "FAQ",
@@ -75,6 +79,10 @@ export default function Layout() {
             {
               text: "Services",
               href: "#services"
+            },
+            {
+              text: "Our Staff",
+              href: "#staff"
             },
             {
               text: "FAQ",
