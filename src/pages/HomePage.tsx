@@ -152,7 +152,7 @@ export default function HomePage() {
             },
             {
               name: "Anna Bryant",
-              role: "Senior Paralegal",
+              role: "Closing Paralegal | Office Manager",
               focus: "Title & Closing Coordination",
               bio: "Manages title searches, document preparation, and lender coordination to ensure flawless real estate transactions across Upstate South Carolina.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585556-qax7jeiy.png",
@@ -160,7 +160,7 @@ export default function HomePage() {
             },
             {
               name: "Willow",
-              role: "Legal Administrator",
+              role: "Legal Assistant",
               focus: "Estate Planning & Client Relations",
               bio: "Assists clients through initial legal consultations, estate document preparation, entity filings, and responsive client communication.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585559-y2xwy7ei.jpg",
