@@ -1,5 +1,6 @@
 import { useId, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { Phone } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import LaunchfolioTwoTone from "@/components/kit/LaunchfolioTwoTone";
@@ -20,6 +21,7 @@ type Booking = {
   imageSrc: string;
   imageAlt?: string;
   cta: { text: string; href: string };
+  phone?: { text: string; href: string };
 };
 
 type FaqStickyBookingProps = {
@@ -112,13 +114,21 @@ const FaqStickyBooking = ({ titleQuiet, title, items, booking, ariaLabel, classN
           {booking.description && (
             <p className="mt-5 max-w-[34ch] text-[length:var(--text-small)] leading-[1.6] text-muted-foreground [overflow-wrap:anywhere]">{booking.description}</p>
           )}
-          <a href={booking.cta.href} className="btn-primary mt-[clamp(1.5rem,2.4vw,2rem)]">
-            <svg aria-hidden="true" viewBox="0 0 16 16" className="size-3.5" fill="none" stroke="currentColor" strokeWidth="1.5">
-              <rect x="1.5" y="2.5" width="13" height="12" rx="2" />
-              <path d="M1.5 6.5h13M5 1v3M11 1v3M5.5 10l2 2 3.5-3.5" />
-            </svg>
-            {booking.cta.text}
-          </a>
+          <div className="mt-[clamp(1.5rem,2.4vw,2rem)] flex flex-wrap items-center gap-3">
+            <a href={booking.cta.href} className="btn-primary">
+              <svg aria-hidden="true" viewBox="0 0 16 16" className="size-3.5" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <rect x="1.5" y="2.5" width="13" height="12" rx="2" />
+                <path d="M1.5 6.5h13M5 1v3M11 1v3M5.5 10l2 2 3.5-3.5" />
+              </svg>
+              {booking.cta.text}
+            </a>
+            {booking.phone && (
+              <a href={booking.phone.href} className="btn-secondary">
+                <Phone aria-hidden="true" className="size-3.5 shrink-0" strokeWidth={1.75} />
+                {booking.phone.text}
+              </a>
+            )}
+          </div>
         </motion.aside>
       </div>
     </section>
