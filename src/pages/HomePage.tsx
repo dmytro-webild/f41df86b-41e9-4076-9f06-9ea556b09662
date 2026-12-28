@@ -5,19 +5,13 @@ import TeamGridCard from "@/components/sections/team/TeamGridCard";
 import PricingTiltedCard from "@/components/sections/pricing/PricingTiltedCard";
 import TestimonialQuoteGrid from "@/components/sections/testimonial/TestimonialQuoteGrid";
 import FaqStickyBooking from "@/components/sections/faq/FaqStickyBooking";
-import LaunchfolioLoader from "@/components/kit/LaunchfolioLoader";
 
 export default function HomePage() {
   return (
     <>
-      <LaunchfolioLoader
-        name="Jack Heckman"
-        role="Managing Attorney"
-      />
-
       <div id="home" data-webild-section="HeroCardHand" data-webild-section-id="HeroCardHand-1" data-section="home" data-scene>
         <HeroCardHand
-          introDelay={0.25}
+          introDelay={0}
           availability="Greenville Legal Services"
           titleQuiet="Integrity and"
           title="trusted legal counsel."
