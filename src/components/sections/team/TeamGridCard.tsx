@@ -12,8 +12,8 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 export type StaffMember = {
   name: string;
   role: string;
-  focus: string;
-  bio: string;
+  focus?: string;
+  bio?: string;
   imageSrc: string;
   imageAlt?: string;
 };
@@ -76,7 +76,7 @@ export default function TeamGridCard({
                 />
               </div>
 
-              <div className="flex flex-col gap-2 pt-1">
+              <div className="flex flex-col pt-1">
                 <div className="flex flex-col">
                   <h3 className="text-[length:var(--text-h3)] font-serif font-medium leading-[1.2] text-foreground">
                     {member.name}
@@ -86,13 +86,17 @@ export default function TeamGridCard({
                   </p>
                 </div>
 
-                <p className="text-[length:var(--text-label)] font-semibold text-muted-foreground/80 tracking-wider uppercase">
-                  {member.focus}
-                </p>
+                {member.focus && (
+                  <p className="text-[length:var(--text-label)] font-semibold text-muted-foreground/80 tracking-wider uppercase mt-2">
+                    {member.focus}
+                  </p>
+                )}
 
-                <p className="text-[length:var(--text-small)] leading-[1.6] text-muted-foreground mt-1">
-                  {member.bio}
-                </p>
+                {member.bio && (
+                  <p className="text-[length:var(--text-small)] leading-[1.6] text-muted-foreground mt-3">
+                    {member.bio}
+                  </p>
+                )}
               </div>
             </motion.div>
           ))}
