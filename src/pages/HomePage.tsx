@@ -228,49 +228,37 @@ export default function HomePage() {
               quote: "Jack Heckman provided exceptional guidance during our property purchase. His attention to detail made the entire closing process completely stress-free.",
               highlight: "made the entire closing process completely stress-free.",
               name: "Hannah Webb",
-              role: "Homeowner, Greenville",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-office_1098-15470.jpg",
-              imageAlt: "Woman at office"
+              role: "Homeowner, Greenville"
             },
             {
               quote: "Forming our LLC with Heckman Law Firm was smooth and straightforward. Jack explained every contract detail clearly and answered all our questions.",
               highlight: "explained every contract detail clearly",
               name: "Owen Bennett",
-              role: "Small Business Owner",
-              imageSrc: "https://img.b2bpic.net/free-photo/successful-business-person-working-from-outdoors_23-2148763861.jpg",
-              imageAlt: "Successful business person working from outdoors"
+              role: "Small Business Owner"
             },
             {
               quote: "Jack helped my family draft our comprehensive will and trust. His thoughtful advice gave us complete peace of mind for the future.",
               highlight: "gave us complete peace of mind",
               name: "Grace Hayes",
-              role: "Estate Planning Client",
-              imageSrc: "https://img.b2bpic.net/free-photo/expressive-senior-female-posing-indoor_344912-1812.jpg",
-              imageAlt: "Expressive senior female posing indoor"
+              role: "Estate Planning Client"
             },
             {
               quote: "We have relied on Jack for three commercial real estate closings in South Carolina. His legal expertise and speed are unmatched.",
               highlight: "His legal expertise and speed are unmatched.",
               name: "Andre Brooks",
-              role: "Commercial Investor",
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-engineer-young-black-worker-handshaking-while-greeting-industrial-building_637285-4767.jpg",
-              imageAlt: "Happy engineer and young black worker handshaking while greeting in industrial building"
+              role: "Commercial Investor"
             },
             {
               quote: "Creating our family trust felt intimidating until we sat down with Jack Heckman. He broke down complex estate laws into clear choices.",
               highlight: "broke down complex estate laws",
               name: "Imogen Price",
-              role: "Greenville Resident",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-modern-businesswoman_23-2147626510.jpg",
-              imageAlt: "Portrait of a modern businesswoman"
+              role: "Greenville Resident"
             },
             {
               quote: "From operating agreements to commercial property lease reviews, Heckman Law Firm has been an essential partner for our company.",
               highlight: "an essential partner for our company.",
               name: "Tyler Sullivan",
-              role: "Local Business Founder",
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-man-office_23-2148480383.jpg",
-              imageAlt: "High angle man at office"
+              role: "Local Business Founder"
             }
           ]}
         />
