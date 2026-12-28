@@ -59,14 +59,14 @@ export default function Layout() {
               label: "Email",
               text: "closings@heckmanlawfirm.com",
               href: "mailto:info@heckmanlaw.com"
-            }
-          ]}
-          socials={[
+            },
             {
+              label: "Phone",
               text: "(864) 250-2889",
-              href: "#contact"
+              href: "tel:+18642502889"
             }
           ]}
+          socials={[]}
           links={[
             {
               text: "Home",

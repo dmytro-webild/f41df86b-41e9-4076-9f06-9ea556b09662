@@ -28,6 +28,10 @@ export default function HomePage() {
             href: "#contact",
             avatarSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg"
           }}
+          secondaryButton={{
+            text: "(864) 250-2889",
+            href: "tel:+18642502889"
+          }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797485090480-dduhl6y6.jpg"
           imageAlt="Heckman Law Firm building in Greenville, SC"
         />
@@ -307,6 +311,10 @@ export default function HomePage() {
             cta: {
               text: "Contact Us Today",
               href: "#contact"
+            },
+            phone: {
+              text: "(864) 250-2889",
+              href: "tel:+18642502889"
             }
           }}
         />
