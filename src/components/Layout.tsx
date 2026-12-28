@@ -57,13 +57,13 @@ export default function Layout() {
           contacts={[
             {
               label: "Email",
-              text: "info@heckmanlaw.com",
+              text: "closings@heckmanlawfirm.com",
               href: "mailto:info@heckmanlaw.com"
             }
           ]}
           socials={[
             {
-              text: "Greenville Office",
+              text: "(864) 250-2889",
               href: "#contact"
             }
           ]}
