@@ -155,7 +155,7 @@ export default function HomePage() {
               imageAlt: "Sarah Mitchell, Senior Real Estate Paralegal"
             },
             {
-              name: "Willow",
+              name: "Willow Pinckney",
               role: "Legal Assistant",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NaNC9Mc4f1KBxiBy5Cp4ciyuWG/uploaded-1797484585559-y2xwy7ei.jpg",
               imageAlt: "Emily Vance, Legal Administrator"
